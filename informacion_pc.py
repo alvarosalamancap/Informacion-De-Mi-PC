@@ -210,7 +210,7 @@ def interactive_menu() -> None:
         option = input(paint("Seleccione una opción: ", YELLOW)).strip()
         print()
         if option == "0":
-            print(paint("Create by @alvarosalamancap", DIM))
+            print(paint("Alvaro Salamanca Peña", DIM))
             print("Saliendo. Hasta luego.")
             break
         if option == "11":
